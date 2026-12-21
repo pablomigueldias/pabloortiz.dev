@@ -53,7 +53,7 @@ export const perfil = {
     {
       cargo: "Analista de Sistemas",
       empresa: "Sechat",
-      periodo: "04/2025 – 09/2025",
+      periodo: "04/2025 – 04/2026",
       resumo:
         "Administrei o Zoho One de uma operação de 16 pessoas (CRM, contratos, permissões) e mantive 5 sites no ar, entre eles o principal em React/Next.js.",
     },
@@ -62,7 +62,7 @@ export const perfil = {
     {
       curso: "Tecnologia em Análise e Desenvolvimento de Sistemas",
       instituicao: "Faculdade Impacta",
-      periodo: "08/2024 – 12/2026",
+      periodo: "08/2024 – 12/2026 (concluído)",
     },
   ],
   // As mais ligadas aos pilares. Lista completa no LinkedIn.
