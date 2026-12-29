@@ -36,11 +36,11 @@ export const projetosAnteriores: ProjetoAnterior[] = [
     repo: "https://github.com/pablomigueldias/analisador-opinioes",
   },
   {
-    nome: "Fraude Pipeline",
+    nome: "Detecção de Fraude em Cartão",
     descricao:
-      "Detecção de transações fraudulentas de ponta a ponta: ETL, Random Forest, API de predição e dashboard de alertas.",
+      "Detecção de fraude numa base com 0,17% de fraudes, com o limiar escolhido pelo custo do erro. No teste, o custo caiu 83%, supondo 5 por alarme falso.",
     pilar: "dados-ml",
-    stack: ["Python", "scikit-learn", "FastAPI", "Streamlit"],
-    repo: "https://github.com/pablomigueldias/fraude-pipeline",
+    stack: ["Python", "scikit-learn", "XGBoost", "SHAP"],
+    repo: "https://github.com/pablomigueldias/deteccao-fraude-cartao",
   },
 ];
