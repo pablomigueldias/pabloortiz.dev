@@ -12,14 +12,6 @@ export type ProjetoAnterior = {
 
 export const projetosAnteriores: ProjetoAnterior[] = [
   {
-    nome: "Churn Prediction",
-    descricao:
-      "Previsão de churn com o custo de cada erro modelado: perder um cliente custa 15 vezes mais que uma ação de retenção à toa, então o modelo prioriza o recall.",
-    pilar: "dados-ml",
-    stack: ["Python", "scikit-learn", "pandas"],
-    repo: "https://github.com/pablomigueldias/churn-prediction",
-  },
-  {
     nome: "Prompt chaining na AWS",
     descricao:
       "Três chamadas encadeadas ao Claude 3 Haiku via Bedrock, orquestradas por Step Functions, sem Lambda e com o estado passado por JSONata.",
