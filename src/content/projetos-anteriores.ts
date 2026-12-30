@@ -12,20 +12,20 @@ export type ProjetoAnterior = {
 
 export const projetosAnteriores: ProjetoAnterior[] = [
   {
+    nome: "Analista de Vendas com IA",
+    descricao:
+      "Agente que responde perguntas em português sobre 98 mil pedidos reais. A IA escolhe a consulta, o SQL calcula e o código barra número que não veio do banco.",
+    pilar: "ia-llms",
+    stack: ["Python", "DuckDB", "Streamlit", "OpenRouter"],
+    repo: "https://github.com/pablomigueldias/analista-de-vendas-ia",
+  },
+  {
     nome: "Prompt chaining na AWS",
     descricao:
       "Três chamadas encadeadas ao Claude 3 Haiku via Bedrock, orquestradas por Step Functions, sem Lambda e com o estado passado por JSONata.",
     pilar: "ia-llms",
     stack: ["AWS Step Functions", "Amazon Bedrock", "JSONata"],
     repo: "https://github.com/pablomigueldias/projeto-generative-aws",
-  },
-  {
-    nome: "Analisador de Opiniões (PT-BR)",
-    descricao:
-      'Sentimento e aspectos ("bateria", "preço", "tela") em opiniões em português, com BERTweet PT-BR e spaCy, rodando offline.',
-    pilar: "ia-llms",
-    stack: ["Python", "spaCy", "Transformers"],
-    repo: "https://github.com/pablomigueldias/analisador-opinioes",
   },
   {
     nome: "Detecção de Fraude em Cartão",
